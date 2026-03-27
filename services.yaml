@@ -1,0 +1,37 @@
+services:
+  jenkins:
+    hostname: jenkins.example.com
+    port: 443
+    local_port: 18001
+
+  argocd-dev:
+    hostname: argocd-dev.example.com
+    port: 443
+    local_port: 18002
+
+  argocd-stg:
+    hostname: argocd-stg.example.com
+    port: 443
+    local_port: 18003
+
+  nexus:
+    hostname: nexus.example.com
+    port: 443
+    local_port: 18006
+
+  sonar:
+    hostname: sonar.example.com
+    port: 443
+    local_port: 18007
+
+  database:
+    hostname: 10.0.1.100
+    port: 1521
+    local_port: 18013
+
+  gitlab:
+    hostname: gitlab.example.com
+    port: 443
+    local_port: 18008
+
+  
